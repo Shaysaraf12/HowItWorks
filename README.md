@@ -2,6 +2,16 @@
 
 A Hebrew, right-to-left site with simple step-by-step guides that help older adults use everyday technology: email, WhatsApp on a computer, printing and online safety.
 
+## Screenshots
+
+### Home page
+
+![Home page with a search box and guide topics](docs/home.png)
+
+### Step-by-step guide
+
+![A guide step with an illustration that highlights the button to click](docs/guide.png)
+
 ## Features
 
 - Step-by-step guides with large controls, adjustable text size and a print view
