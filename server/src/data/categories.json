@@ -1,0 +1,6 @@
+[
+  { "id": "email", "name": "דואר אלקטרוני", "description": "פתיחת חשבון, שליחת הודעות וצירוף קבצים", "icon": "mail" },
+  { "id": "messaging", "name": "וואטסאפ", "description": "הודעות ושיחות מהמחשב", "icon": "message" },
+  { "id": "printing", "name": "הדפסה", "description": "להוציא מסמך מהמחשב אל הנייר", "icon": "printer" },
+  { "id": "safety", "name": "בטיחות ברשת", "description": "לזהות הונאות ולשמור על הפרטים", "icon": "shield" }
+]

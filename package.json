@@ -1,0 +1,21 @@
+{
+  "name": "how-it-works",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n db,server,client -c yellow,blue,green \"npm run db -w server\" \"wait-on tcp:127.0.0.1:27017 && npm run dev -w server\" \"wait-on http-get://127.0.0.1:5000/api/health && npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "test": "npm test -w server",
+    "seed": "npm run seed -w server",
+    "make-admin": "npm run make-admin -w server --",
+    "add-images": "npm run add-images -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7",
+    "wait-on": "^9.5.1"
+  }
+}
